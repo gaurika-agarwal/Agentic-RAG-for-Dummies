@@ -35,13 +35,5 @@ Agentic RAG is an advanced version of Retrieval-Augmented Generation where AI ag
 
 This improves flexibility and accuracy compared to traditional RAG systems.
 
-## Future Improvements
-- Multi-document knowledge base
-- Web interface deployment
-- Multi-agent orchestration
-- Streaming responses
 
-
-
-Clone the repository:
 
